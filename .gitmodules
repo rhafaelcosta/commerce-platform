@@ -18,3 +18,7 @@
 	path = template
 	url = https://github.com/rhafaelcosta/-commerce-template.git
 	branch = main
+[submodule "microservices/billing-scheduler-service"]
+	path = microservices/billing-scheduler-service
+	url = https://github.com/rhafaelcosta/commerce-billing-scheduler-service.git
+	branch = main
